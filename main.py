@@ -1,10 +1,16 @@
 from fastapi import FastAPI, Body, BackgroundTasks
 from fastapi.responses import FileResponse
 from TTS.api import TTS
-import tempfile, uuid, os
+import tempfile, uuid, os, torch, collections
+from TTS.utils import radam
 
 app = FastAPI()
 
+torch.serialization.add_safe_globals([
+    dict,
+    collections.defaultdict,
+    radam.RAdam
+])
 # Preload the model (you can switch to another model)
 # JP: tts_models/ja/kokoro/tacotron2-DDC
 # EN: tts_models/en/ljspeech/tacotron2-DDC

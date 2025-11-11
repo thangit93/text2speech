@@ -28,6 +28,8 @@ Install dependencies
 
 ```bash
 pip install -r requirements.txt
+or 
+poetry install
 ```
 
 Japanese language support
@@ -59,10 +61,15 @@ text2voice_ai/
 
 ## 4. Run the API
 ```
-uvicorn app:app --host 0.0.0.0 --port 8000
+uvicorn main:app --host 0.0.0.0 --port 8000
+or
+poetry run uvicorn main:app --reload --host 0.0.0.0 --port 8000  
 ```
 
-## 5. Custom Voice Training (Optional)
+## 5. Use docker
+(Doing)
+
+## 6. Custom Voice Training (Optional)
 ### 1. Prepare your dataset
 ```
 dataset/
