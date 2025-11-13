@@ -6,9 +6,8 @@ authors = [
     {name = "thangtd1993@gmail.com"}
 ]
 readme = "README.md"
-requires-python = ">=3.9,<=3.11"
+requires-python = ">=3.10,<=3.11"
 dependencies = [
-    "tts[ja] (>=0.22.0,<0.23.0)",
     "uvicorn (>=0.38.0,<0.39.0)",
     "fastapi (>=0.121.1,<0.122.0)",
     "transformers (>=4.36,<4.42)",
@@ -16,6 +15,18 @@ dependencies = [
     "torchaudio (<2.6)",
     "python-dotenv (>=1.2.1,<2.0.0)",
     "pydub (>=0.25.1,<0.26.0)",
+    "librosa (>=0.11.0,<0.12.0)",
+    "coqpit (>=0.0.17,<0.0.18)",
+    "einops (>=0.8.1,<0.9.0)",
+    "pypinyin (>=0.55.0,<0.56.0)",
+    "hangul-romanize (>=0.1.0,<0.2.0)",
+    "num2words (>=0.5.14,<0.6.0)",
+    "spacy (>=3.8.8,<4.0.0)",
+    "trainer (>=0.0.36,<0.0.37)",
+    "pandas (>=2.3.3,<3.0.0)",
+    "matplotlib (>=3.10.7,<4.0.0)",
+    "cutlet (>=0.5.0,<0.6.0)",
+    "fugashi[unidic-lite] (>=1.5.2,<2.0.0)",
 ]
 
 
